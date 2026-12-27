@@ -43,7 +43,7 @@ A08 and B09 remain [additional exploratory cases](#additional-exploratory-cases)
 
 ### A04 · The Missing Evidence: Surrogacy in India
 
-**Practice.** Try the questions below or open [Evidence Desk](https://uxer-janine.github.io/claim-source-benchmark-pilot/lab/game/) before opening the recorded assessment.
+**Practice.** Try the questions below or open [Evidence Desk](https://janinerobi.github.io/claim-source-benchmark-pilot/lab/game/) before opening the recorded assessment.
 
 **Claim summary:** Industry organizations estimated annual surrogacy revenue above US$2 billion, and India had thousands of IVF clinics.
 

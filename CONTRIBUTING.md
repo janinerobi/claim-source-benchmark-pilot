@@ -1,6 +1,6 @@
 # Share Feedback or Contribute
 
-Use this guide to ask a question, suggest a correction, or submit a review. A GitHub issue is a public note the project can track and discuss. Sign in to [open an issue](https://github.com/Uxer-Janine/claim-source-benchmark-pilot/issues/new). Include the page or case ID and enough detail for someone else to follow your report.
+Use this guide to ask a question, suggest a correction, or submit a review. A GitHub issue is a public note the project can track and discuss. Sign in to [open an issue](https://github.com/janinerobi/claim-source-benchmark-pilot/issues/new). Include the page or case ID and enough detail for someone else to follow your report.
 
 | What you want to do | What to include |
 | --- | --- |

@@ -27,4 +27,4 @@ The five original human assessments remain provisional. Exact Wikipedia revision
 
 Invite independent reviews using the standalone packet, recover verified revisions or better locators where possible, and test Evidence Desk with first-time learners and a screen reader. Guided onboarding and more playable cases are future public development. Agreement requires matching overall and subclaim verdicts on the same breakdown. Any disagreement requires documented adjudication before scoring. See the [research notes](RESEARCH_NOTES.md) and [roadmap](NEXT_STEPS.md).
 
-[Published repository](https://github.com/Uxer-Janine/claim-source-benchmark-pilot) · [Live Evidence Desk](https://uxer-janine.github.io/claim-source-benchmark-pilot/lab/game/)
+[Published repository](https://github.com/janinerobi/claim-source-benchmark-pilot) · [Live Evidence Desk](https://janinerobi.github.io/claim-source-benchmark-pilot/lab/game/)

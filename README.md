@@ -10,7 +10,7 @@ Use the guide and cases to practice how to:
 - Separate what a source directly supports from what it only suggests.
 - Document a verdict and explain why reviewers might disagree.
 
-[![Explore Evidence Desk — Start Investigating](assets/evidence-desk-banner.svg)](https://uxer-janine.github.io/claim-source-benchmark-pilot/lab/game/)
+[![Explore Evidence Desk — Start Investigating](assets/evidence-desk-banner.svg)](https://janinerobi.github.io/claim-source-benchmark-pilot/lab/game/)
 
 ## Explore the knowledge base
 
@@ -18,7 +18,7 @@ Use the guide and cases to practice how to:
 | --- | --- |
 | [Home](README.md) | Choose a starting point. |
 | [Annotation Guidelines](annotation-guidelines.md) | Learn the method, look up verdicts, and copy the assessment template. |
-| **[Evidence Desk](https://uxer-janine.github.io/claim-source-benchmark-pilot/lab/game/)** | Practice sorting evidence and explaining a judgment in the playable A04 investigation. |
+| **[Evidence Desk](https://janinerobi.github.io/claim-source-benchmark-pilot/lab/game/)** | Practice sorting evidence and explaining a judgment in the playable A04 investigation. |
 | [Case Library](docs/INVESTIGATIONS.md) | Try A01 → A04 → A03 and compare your reasoning with the provisional assessments. |
 | [Research & Review](docs/RESEARCH_NOTES.md) | Explore the contributor comparison, evidence map, independent review, and next steps. |
 

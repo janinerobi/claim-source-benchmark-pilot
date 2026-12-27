@@ -31,9 +31,9 @@ jobs:
           <html lang="en">
           <meta charset="utf-8">
           <meta name="viewport" content="width=device-width, initial-scale=1">
-          <meta http-equiv="refresh" content="0; url=https://github.com/Uxer-Janine/claim-source-benchmark-pilot#readme">
+          <meta http-equiv="refresh" content="0; url=https://github.com/janinerobi/claim-source-benchmark-pilot#readme">
           <title>Claim–Source Verification Knowledge Base</title>
-          <a href="https://github.com/Uxer-Janine/claim-source-benchmark-pilot#readme">Open the Claim–Source Verification Knowledge Base</a>
+          <a href="https://github.com/janinerobi/claim-source-benchmark-pilot#readme">Open the Claim–Source Verification Knowledge Base</a>
           </html>
           HTML
           cp lab/game/index.html lab/game/game.css lab/game/game.js _site/lab/game/
